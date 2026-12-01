@@ -21,7 +21,7 @@ public class CheckStrongNumber {
 		int n = sc.nextInt();
 		int n1 = n;
 		int n2 = 0;
-		while(n >0)
+		while(n > 0)
 		{
 			int l = n%10;
 			System.out.println("last digit is : "+l);
