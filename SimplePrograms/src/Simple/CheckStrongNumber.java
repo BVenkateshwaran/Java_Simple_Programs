@@ -23,7 +23,7 @@ public class CheckStrongNumber {
 		int n2 = 0;
 		while(n > 0)
 		{
-			int l = n %10;
+			int l = n % 10;
 			System.out.println("last digit is : "+l);
 			n2 = n2+findFactorial(l);
 			n = n/10;
