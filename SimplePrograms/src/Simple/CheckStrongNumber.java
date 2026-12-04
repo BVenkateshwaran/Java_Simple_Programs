@@ -24,7 +24,7 @@ public class CheckStrongNumber {
 		while(n > 0)
 		{
 			int l = n % 10;
-			System.out.println("last digit is : "+l);
+			System.out.println("last digit is : " +l);
 			n2 = n2+findFactorial(l);
 			n = n/10;
 			System.out.println("n = "+n);
