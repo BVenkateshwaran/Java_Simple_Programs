@@ -2,7 +2,8 @@ package Simple;
 // Check number is Prime or not
 import java.util.Scanner;
 
-public class CheckPrimeNum {
+public class CheckPrimeNum
+{
 	static Scanner sc = new Scanner(System.in);
 	
 	public static boolean isPrime(int n)
