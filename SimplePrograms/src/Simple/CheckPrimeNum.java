@@ -28,7 +28,7 @@ public class CheckPrimeNum
 		int n = sc.nextInt();
 		if(isPrime(n))
 		{
-			System.out.println(n +" is a Prime Number!");
+			System.out.println(n + " is a Prime Number!");
 		}
 		else
 		{
