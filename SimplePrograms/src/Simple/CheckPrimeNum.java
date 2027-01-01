@@ -32,7 +32,7 @@ public class CheckPrimeNum
 		}
 		else
 		{
-			System.out.println(n+" is not a Prime Number");
+			System.out.println(n +" is not a Prime Number");
 		}
 	}
 
